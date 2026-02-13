@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pass.css">
+</head>
+<body>
+   <form onsubmit="checkPassword(); return false;">
+    <h1>Password Validation</h1>
+    <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Your Password">
+
+    <label for="cnfrm-password">Confirm Password</label>
+        <input type="password" id="cnfrm-password" placeholder="Confirm password">
+        <p id="message"></p>
+        <input type="submit" onclick="checkPassword()" value="SUBMIT"/>
+ </form>
+   
+   <div id="result">
+        <h1 class="oo">Matched Successfully</h1>
+        <img id="qwe" src="https://cdn-icons-png.flaticon.com/512/742/742751.png" alt="Happy Smile">
+    </div>
+
+    <div id="sad">
+    <h1 class="www">Try Again</h1>
+    <img src="https://cdn-icons-png.flaticon.com/512/742/742752.png" alt="Sad Smile">
+    </div>
+
+    <script src="pass.js"></script>
+</body>
+</html>
